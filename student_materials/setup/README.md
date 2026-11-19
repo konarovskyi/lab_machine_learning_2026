@@ -84,7 +84,7 @@ companion files. Lab 1 has one notebook containing all exercise statements,
 examples, short tasks, supplied code, and homework. It needs no helper files.
 Follow the exercise numbers in order and keep your explanations with your code.
 
-## Preparing for Lab 2 when it is released
+## Preparing for Lab 2
 
 Lab 2 adds `torchvision` for the MNIST dataset and Pillow for digit images.
 Keep your existing course environment and first run the import checks in the
