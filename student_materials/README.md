@@ -51,6 +51,17 @@ Choose **one** notebook.
 - [Beginner notebook · Concentric rings](lab_03/lab_03_beginner.ipynb) — classify a point from its two coordinates. Train a linear classifier and a neural network with one hidden layer, then plot how each separates the inner and outer rings. The notebook generates its own data and runs on the CPU.
 - [MNIST notebook · Training a digit recogniser](lab_03/lab_03.ipynb) — build a network for handwritten digits, follow one gradient update, write the training loop, and compare optimizers and architectures. Allow time to download MNIST if you do not already have it.
 
+## Lab 4 · Which bends should a curve keep?
+
+Choose **one** notebook. Both use the same 17 noisy observations. You will
+fit curves and use fresh validation data to decide which bends help prediction.
+
+- [Beginner notebook](lab_04/lab_04_beginner.ipynb) — build a curve one bend at a time, program one weight update, and compare three penalty strengths.
+- [Standard notebook](lab_04/lab_04.ipynb) — construct an interpolating curve, implement the full training loop, and compare six penalty strengths.
+
+Both notebooks generate their own data and run on CPU in the course environment.
+Exercises 1–4 are for class and Exercise 5 is homework.
+
 ## Saving and submitting your work
 
 Work through the exercises in your own notebook copy. Write your explanations
