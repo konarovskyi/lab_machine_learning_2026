@@ -62,6 +62,28 @@ fit curves and use fresh validation data to decide which bends help prediction.
 Both notebooks generate their own data and run on CPU in the course environment.
 Exercises 1–4 are for class and Exercise 5 is homework.
 
+## Lab 5 · Can a transformer write a play?
+
+Choose **one** notebook. Start with a bigram model that predicts the next
+character from the last one. Then train a small decoder-only transformer
+and type a line for it to continue. Try different temperatures in the
+writing box or use the plain text cell. The **Training settings** cell
+lets you change the context length, model size and number of updates.
+
+- [Beginner notebook](lab_05/lab_05_beginner.ipynb) — compute attention weights with guidance and sample the next character.
+- [Standard notebook](lab_05/lab_05.ipynb) — implement causal self-attention and the transformer's forward pass.
+
+Copy the whole `lab_05/` folder. Keep [`lab_05_support.py`](lab_05/lab_05_support.py)
+beside your notebook. The `data/` folder contains [*Romeo and Juliet*](lab_05/data/romeo_and_juliet.txt).
+You can add your own UTF-8 `.txt` files or replace the play with them.
+On Colab, follow **Start here** to upload the helper and your training text
+before the first import.
+Both notebooks run on the CPU and can use a CUDA GPU if available.
+Exercises 1–4 are for class. Exercises 5 and 6 are homework. For Exercise 6,
+keep the [first chapter of *Alice’s Adventures in Wonderland*](lab_05/extra/alice_chapter_1.txt)
+or your own second text in `extra/`, separate from `data/`.
+Exercise 7 is an optional project on completing first names. You can skip it entirely.
+
 ## Saving and submitting your work
 
 Work through the exercises in your own notebook copy. Write your explanations
